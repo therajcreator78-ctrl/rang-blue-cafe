@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RANG BLUE CAFE | Restaurant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins, sans-serif;
+}
+
+body{
+background:#fafafa;
+color:#333;
+}
+
+header{
+background:#0b2545;
+color:white;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+header h1{
+font-size:28px;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1") center/cover;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:55px;
+text-shadow:2px 2px 8px black;
+}
+
+.hero p{
+margin-top:10px;
+font-size:18px;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:#ff7a00;
+color:white;
+text-decoration:none;
+border-radius:5px;
+display:inline-block;
+}
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:32px;
+color:#0b2545;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.menu-card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.menu-card h3{
+color:#ff7a00;
+margin-bottom:10px;
+}
+
+.menu-card ul{
+list-style:none;
+}
+
+.menu-card li{
+padding:5px 0;
+border-bottom:1px dashed #ddd;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+height:200px;
+object-fit:cover;
+}
+
+.review-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.review{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact{
+text-align:center;
+}
+
+footer{
+background:#0b2545;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+iframe{
+width:100%;
+height:350px;
+border:0;
+margin-top:30px;
+}
+
+@media(max-width:800px){
+.about{
+grid-template-columns:1fr;
+}
+.hero h2{
+font-size:40px;
+}
+header{
+justify-content:center;
+text-align:center;
+}
+nav{
+margin-top:10px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>RANG BLUE CAFE</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>RANG BLUE CAFE</h2>
+<p>Restaurant • Bakery</p>
+<p>⭐ 4.4 Rating | Pure Veg Restaurant</p>
+<a class="btn" href="#menu">View Menu</a>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+<img 
+src=https://lh3.googleusercontent.com/gps-cs-s/AHVAwepARLS80nEChBJ7aQLjB63P53SetC9kPAYuFDp92qV7aV4T9SQGpFrksgfBGA7RJ4wO6dQTa1i9gnq_77XkTBTBqq0KvgBBZrF3PhzbF_sfyFyPHQspnOMMR70Kh42BHAkXO14axaDN6io=w408-h544-k-no>
+
+<div>
+<p>
+RANG BLUE CAFE & RESTRO is a popular family restaurant located in 
+New Parihar Nagar, Bhadwasiya RTO Link Rd, Jodhpur.
+</p>
+
+<p>
+We serve delicious vegetarian dishes including North Indian, Chinese, 
+South Indian, Pizza, Pasta and Breakfast items.
+</p>
+
+<p>
+💰 Price Range: ₹200 – ₹400 <br>
+🍽 Dine-in • Delivery • Drive-through <br>
+📍 Jodhpur, Rajasthan
+</p>
+
+</div>
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2 class="section-title">Popular Menu</h2>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+<h3>Breakfast</h3>
+<ul>
+<li>Aloo Paratha – ₹90</li>
+<li>Paneer Paratha – ₹110</li>
+<li>Chola Bhature – ₹160</li>
+<li>Pav Bhaji – ₹130</li>
+<li>Maggi Masala – ₹130</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Starters</h3>
+<ul>
+<li>Paneer Pakoda – ₹150</li>
+<li>French Fries – ₹120</li>
+<li>Paneer Tikka – ₹210</li>
+<li>Veg Pakoda – ₹130</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Pizza</h3>
+<ul>
+<li>Cheese Pizza – ₹180</li>
+<li>Mix Pizza – ₹200</li>
+<li>Cheese Corn Pizza – ₹190</li>
+<li>Tandoori Paneer Pizza – ₹210</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Chinese</h3>
+<ul>
+<li>Veg Chowmein – ₹145</li>
+<li>Paneer 65 – ₹220</li>
+<li>Veg Manchurian – ₹170</li>
+<li>Dragon Potato – ₹210</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Paneer Specials</h3>
+<ul>
+<li>Shahi Paneer – ₹290</li>
+<li>Kadai Paneer – ₹310</li>
+<li>Paneer Butter Masala – ₹320</li>
+<li>Paneer Lababdar – ₹320</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Rice & Biryani</h3>
+<ul>
+<li>Veg Biryani – ₹200</li>
+<li>Hyderabadi Biryani – ₹220</li>
+<li>Jeera Rice – ₹140</li>
+<li>Paneer Pulao – ₹190</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Soup</h3>
+<ul>
+<li>Cream of Tomato Soup - ₹110</li>
+<li>Hot N Sour Soup - ₹120</li>
+<li>Tomato Soup - ₹100</il>
+<li>Veg Manchow Soup - ₹120</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Burger</h3>
+<ul>
+<li>Aloo Tikki Burger - ₹100</li>
+<li>Cheese Burger - ₹120</li>
+<li>Paneer Burger - ₹120</li>
+<li>Veg Burger - ₹110</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Sandwich</h3>
+<ul>
+<li>Bombay Sandwich - ₹120</li>
+<li>Paneer Tikka Sandwich - ₹130</li>
+<li>Veg Cheese Sandwich - ₹120</li>
+<li>Veg Sandwich - ₹100</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Pasta</h3>
+<ul>
+<li>Pasta Red - ₹240</li>
+<li>Pasta White - ₹240</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Kofta</h3>
+<ul>
+<li>Gulab Jamun Sabji - ₹320</li>
+<li>Malai Kofta - ₹320</li>
+<li>Punjabi Kofta - ₹330</li>
+<li>Shaam Savera Kofta - ₹340</li>
+</ul>
+</div>
+
+
+<div class="menu-card">
+<h3>Kaju Special</h3>
+<ul>
+<li>Kaju Butter Masala - ₹340</li>
+<li>Kaju Curry - ₹330</li>
+<li>Kaju Kismis - ₹330</li>
+<li>Kaju Paneer - ₹330</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Salad & Papad</h3>
+<ul>
+<li>Bundi Raita - ₹110</li>
+<li>Buttermilk - ₹40</li>
+<li>Fry Raita - ₹130</li>
+<li>Pineapple Raita - ₹150</li>
+<li>Plain Dahi - ₹60</li>
+<li>Veg. Raita - ₹110</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Salad & Papad</h3>
+<ul>
+<li>Masala Papad - ₹80</li>
+<li>Papad Churi - ₹120</li>
+<li>Plain Khichiya - ₹50</li>
+<li>Plain Papad - ₹40</li>
+<li>Sprint Masala Onion - ₹70</li>
+<li>Masala Khichiya - ₹30</li>
+<li>Green Salad - ₹70</li>
+<li>Onion Salad - ₹40</li>
+<li>Cheese Masala Papad - ₹100</li>
+<li>Cheese Masala Khichiya - ₹120</li>
+</ul>
+</div>
+
+
+<div class="menu-card">
+<h3>Indian Bread</h3>
+<ul>
+<li>Butter Naan - ₹70</li>
+<li>Cheese Naan - ₹90</li>
+<li>Chur Chur Naan - ₹70</li>
+<li>Garlic Naan - ₹80</li>
+<li>Laccha Paratha - ₹60</li>
+<li>Missi Roti - ₹55</li>
+<li>Plain Naan - ₹55</li>
+<li>Tandoori Roti Butter - ₹30</li>
+<li>Tandoori Roti Plain - ₹25</li>
+<li>Tawa Roti Butter - ₹25</li>
+<li>Tawa Roti Plain - ₹20</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Veggies</h3>
+<ul>
+<li>Chana Masala - ₹240</li>
+<li>Exotic Garlic Chatani - ₹150</li>
+<li>Gatta Masala (Jodhpuri) - ₹240</li>
+<li>Jeera Aloo - ₹180</li>
+<li>Lehsuniya Aloo - ₹180</li>
+<li>Lehsuniya Palak - ₹180</li>
+<li>Malai Pyaj - ₹250</li>
+<li>Methi Malai Matar - ₹250</li>
+<li>Mix. Veg. - ₹220</li>
+<li>Mushroom Masala - ₹250</li>
+<li>Sev Bhaji - ₹240</li>
+<li>Sev Tamatar - ₹220</li>
+<li>Veg. Jaipuri - ₹240</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>South Indian</h3>
+<ul>
+<li>Cheese Masala Dosa - ₹170</li>
+<li>Masala Dosa - ₹160</li>
+<li>Mix Uttapam - ₹170</li>
+<li>Onion Rawa Masala Dosa - ₹190</li>
+<li>Onion Uttapam - ₹170</li>
+<li>Paneer Masala Dosa - ₹170</li>
+<li>Paneer Uttapam - ₹180</li>
+<li>Plain Dosa - ₹120</li>
+<li>Rawa Cheese Dosa - ₹200</li>
+<li>Rawa Masala Dosaa - ₹180</li>
+<li>Rawa Paneer Dosa - ₹200</li>
+<li>Rawa Plain Dosa - ₹140</li>
+<li>Spring Masala Dosa - ₹170</li>
+<li>Tomato Uttapam - ₹170</li>
+</ul>
+</div>
+
+<div class="menu-card">
+<h3>Paneer Kitchen</h3>
+<ul>
+<li>Cheese Butter Masala - ₹340</li>
+<li>Garlic Tawa Paneer - ₹320</li>
+<li>Handi Paneer - ₹310</li>
+<li>Kadai Paneer - ₹310</li>
+<li>Matar Paneer - ₹290/li>
+<li>Palak Paneer - ₹290</li>
+<li>Paneer Angara - ₹320</li>
+<li>Paneer Bhurji - ₹320</li>
+<li>Paneer Butter Masala - ₹320</li>
+<li>Paneer Do Pyaza - ₹310</li>
+<li>Paneer Kolhapuri- ₹320</li>
+<li>Paneer Lababdar - ₹320</li>
+<li>Paneer Pasanda - ₹330</li>
+<li>Paneer Tikka Masala - ₹320</li>
+<li>Paneer Tufani - ₹320</li>
+<li>Shahi Paneer - ₹290</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="section-title">Food Gallery</h2>
+
+<div class="gallery">
+
+<img 
+src=https://lh3.googleusercontent.com/gps-cs-s/AHVAweocHQfO_SVFdPMiQeweUOsLtjdtMyfrHavRBoArDp4GxOm4vlfFFKvP1oNRUJMLBJ29wHkBMbz9EWTj0NV2FmIft67t-9H-Yv9f61owqcxsYnCZ5gL_UO0MUIOGtxJox9rGZ5c=w185-h185-p-k-no>
+<img 
+src=https://lh3.googleusercontent.com/gps-cs-s/AHVAwepYuJ4W3j2Wwenz-J6rmnt4TaLS0utFdy7BMG2jIGpjsyqCCNAeihRicvuxtMNRPeb2LE74lS4wPaVZ899MAU04mSbPWtSobJOJtye0d-zy0hICwfn6vrq7xSK0av5DQUD8NXmD=w185-h185-p-k-no>
+<img 
+src=https://lh3.googleusercontent.com/gps-cs-s/AHVAwergylY8tHTFMisshXeJ0SX0NMCJCcK2UhGwYQtuJSJg5HV0g0Q2wLQBPzBjLTMqMiNwDKb1P1ElDKN3R9yMkwY-hitT_j9LIGdmpzWyG-cekTUQI-xT9FSlruaokUNHQ5tQPWVe=w284-h370-p-k-no>
+<img 
+src=https://lh3.googleusercontent.com/gps-cs-s/AHVAwerVR5OLhe7RFcVN3gP7gZb6VpQkXs1NOfmdgo40SWeUpqREk_LPTnShy5TrbhYvTwnrIauE-_GXu6qL_aKJCqhCEsp43cyI3ExSV0fgQrNdys4rfJf-YhicDRYyZpIoEO8IYZwc9Q=w284-h370-p-k-no>
+
+</div>
+
+</section>
+
+<section id="reviews">
+
+<h2 class="section-title">Customer Reviews</h2>
+
+<div class="review-container">
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐
+<p>Best place for family parties and budget friendly food.</p>
+</div>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐
+<p>Service and staff are good and the food is tasty.</p>
+</div>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐
+<p>Nice family restaurant with good atmosphere.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<p>📍 NEW PARIHAR NAGAR, Bhadwasiya RTO Link Rd, Jodhpur</p>
+<p>📞 096368 91616</p>
+<p>⏰ Open Daily – Closes 11 PM</p>
+
+<a class="btn" href="tel:09636891616">Call Now</a>
+
+<iframe
+src="https://maps.google.com/maps?q=jodhpur&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 RANG BLUE CAFE | All Rights Reserved
+</footer>
+
+</body>
+</html>
+"""
+
+path = "/mnt/data/rang_blue_cafe_pro.html"
+with open(path, "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+path
